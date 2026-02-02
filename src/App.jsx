@@ -46,7 +46,7 @@ function App() {
     />
   ))
   
-  // reset state as if the app reloaded
+  // reset state
   function startOver() {
     resetTimer()
     setDice(generateNewDice())
