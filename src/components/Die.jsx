@@ -9,6 +9,7 @@ function Die(props) {
   const { id, value, isHeld, holdDie } = props
   const imageSources = [oneDie, twoDie, threeDie, fourDie, fiveDie, sixDie]
 
+  // takes the proper image for each die
   const img = imageSources[value - 1]
 
   return (
